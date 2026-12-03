@@ -5,33 +5,33 @@
  * IndexedDB, not in the service worker cache.
  */
 const PRECACHE = [
-  "./assets/APEv2Parser-BBKWbaeM.js",
-  "./assets/AbstractID3v1Parser-BEyiVNfN.js",
-  "./assets/AdtsFrameHeader-B2BfC0Rq.js",
-  "./assets/AiffParser-zFY08dGq.js",
-  "./assets/AsfParser-CdR_8-ry.js",
-  "./assets/CafParser-DzmrIJCM.js",
-  "./assets/DsdiffParser-BdrAUUsz.js",
-  "./assets/DsfParser-DnF1kqd4.js",
-  "./assets/EmbeddedID3v2-DFYTGw5C.js",
-  "./assets/FlacParser-BisemuDK.js",
-  "./assets/FlacStream-B38snUKc.js",
-  "./assets/FrameParser-C7XBiD-U.js",
-  "./assets/ID3v2Parser-BMc2iISG.js",
-  "./assets/MP4Parser-CRVtTGGY.js",
-  "./assets/MatroskaParser--irBRAVh.js",
-  "./assets/MpegParser-DDePET4a.js",
-  "./assets/MusepackParser-BxPFMzEz.js",
-  "./assets/OggParser-DE8-oHzN.js",
-  "./assets/TokenizerView-C2KykXZ9.js",
-  "./assets/VorbisStream-Cy8VztSj.js",
-  "./assets/WavPackParser-2LsoChAO.js",
-  "./assets/WaveParser-BNOJeZnY.js",
-  "./assets/core-BOtlzm0I.js",
-  "./assets/id3v2-RvuAnvcX.js",
-  "./assets/index-BDfeEcdl.js",
+  "./assets/APEv2Parser-B6k6kSu8.js",
+  "./assets/AbstractID3v1Parser-CAonqxXu.js",
+  "./assets/AdtsFrameHeader-CcdcUD7H.js",
+  "./assets/AiffParser-J8DWRGlZ.js",
+  "./assets/AsfParser-BL-62pnD.js",
+  "./assets/CafParser-BsP1ibTv.js",
+  "./assets/DsdiffParser-BaOTNb7_.js",
+  "./assets/DsfParser-H1k9IX3Z.js",
+  "./assets/EmbeddedID3v2-D6cE3nO7.js",
+  "./assets/FlacParser-BVwlvILt.js",
+  "./assets/FlacStream-C35qPWYb.js",
+  "./assets/FrameParser-CmGINQub.js",
+  "./assets/ID3v2Parser-BzNL_zvq.js",
+  "./assets/MP4Parser-COou3VeN.js",
+  "./assets/MatroskaParser-IFpWz1GQ.js",
+  "./assets/MpegParser-BvNH5JGo.js",
+  "./assets/MusepackParser-VNvWXvk9.js",
+  "./assets/OggParser-4jUz478f.js",
+  "./assets/TokenizerView-CU4gCttD.js",
+  "./assets/VorbisStream-DqszgtKz.js",
+  "./assets/WavPackParser-C16L1w_2.js",
+  "./assets/WaveParser-DqkXNO-8.js",
+  "./assets/core-CpqMI56P.js",
+  "./assets/id3v2-Bu9LIaGw.js",
   "./assets/index-DhRS6qrO.css",
-  "./assets/wav-DSOJdhX6.js",
+  "./assets/index-GeXAdzi1.js",
+  "./assets/wav-iv_mfhHa.js",
   "./icons/apple-touch-icon.png",
   "./icons/favicon-32.png",
   "./icons/icon-192.png",
@@ -41,7 +41,7 @@ const PRECACHE = [
   "./manifest.webmanifest"
 ];
 const CACHE_PREFIX = 'album-poc-';
-const CACHE_NAME = 'album-poc-9f36cbc614';
+const CACHE_NAME = 'album-poc-fc99430064';
 const SCOPE = self.registration.scope;
 const INDEX_URL = new URL('index.html', SCOPE).href;
 const PRECACHED_URLS = new Set(PRECACHE.map((path) => new URL(path, SCOPE).href));
