@@ -1,7 +1,7 @@
 {
-  "name": "Album POC — Personal Music",
-  "short_name": "Album POC",
-  "description": "Feasibility proof of concept: select an album folder, copy it into browser storage, play it offline.",
+  "name": "Album Player — Personal Music",
+  "short_name": "Album Player",
+  "description": "A personal offline album player: choose a folder, keep the music on this device, play anywhere.",
   "id": "./",
   "start_url": "./",
   "scope": "./",
