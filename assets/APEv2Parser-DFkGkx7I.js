@@ -1,0 +1,1 @@
+export{P as APEv2Parser,F as APEv2TagParser}from"./core-w1lyP8en.js";
