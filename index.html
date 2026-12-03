@@ -17,8 +17,8 @@
     <meta name="mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
     <meta name="apple-mobile-web-app-title" content="Album Player" />
-    <script type="module" crossorigin src="./assets/index-J56zTUM6.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-Cpqanr2J.css">
+    <script type="module" crossorigin src="./assets/index-v5sXR-hH.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-B9HCfXW_.css">
   </head>
   <body>
     <div id="app">
@@ -45,7 +45,7 @@
     </div>
 
     <footer id="playerbar" class="playerbar" hidden>
-      <div class="player-track">
+      <button id="open-now-playing" class="player-track" type="button" aria-label="Open Now Playing">
         <div class="player-art-wrap">
           <img id="player-art" class="player-art" alt="" hidden />
           <div id="player-art-placeholder" class="player-art placeholder">♪</div>
@@ -53,9 +53,10 @@
         <div class="player-meta">
           <div id="player-title" class="player-title">—</div>
           <div id="player-artist" class="player-artist"></div>
+          <div id="player-source" class="player-source" hidden></div>
           <div id="player-status" class="player-status"></div>
         </div>
-      </div>
+      </button>
       <div class="player-controls">
         <button id="prev-btn" class="icon-btn" type="button" aria-label="Previous track">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5h2v14H6zM20 5v14L9.5 12z" /></svg>
@@ -74,6 +75,51 @@
         <span id="time-total" class="time">0:00</span>
       </div>
     </footer>
+
+    <nav id="bottom-nav" class="bottom-nav" aria-label="Main navigation">
+      <button class="nav-btn is-active" type="button" data-nav-tab="albums" aria-current="page">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z" /></svg>
+        <span>Albums</span>
+      </button>
+      <button class="nav-btn" type="button" data-nav-tab="playlists">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h12v2H4zM4 11h12v2H4zM4 16h8v2H4zM18 6v10.2a3 3 0 1 1-2-2.8V6z" /></svg>
+        <span>Playlists</span>
+      </button>
+    </nav>
+
+    <section id="now-playing" class="now-playing" hidden aria-label="Now playing">
+      <div class="now-playing-card" role="dialog" aria-modal="true" aria-labelledby="np-title">
+        <div class="np-top">
+          <span class="np-eyebrow">Now Playing</span>
+          <button id="np-close" class="icon-btn" type="button" aria-label="Close Now Playing">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" /></svg>
+          </button>
+        </div>
+        <div class="np-art-wrap">
+          <img id="np-art" class="np-art" alt="" hidden />
+          <div id="np-art-placeholder" class="np-art placeholder">♪</div>
+        </div>
+        <h2 id="np-title" class="np-title">—</h2>
+        <p id="np-artist" class="np-artist"></p>
+        <p id="np-source" class="np-source" hidden></p>
+        <div class="np-progress">
+          <input id="np-seek" class="seek" type="range" min="0" max="1000" value="0" step="1" aria-label="Seek in track" />
+          <div class="np-times"><span id="np-time-current" class="time">0:00</span><span id="np-time-total" class="time">0:00</span></div>
+        </div>
+        <div class="np-controls">
+          <button id="np-prev" class="icon-btn" type="button" aria-label="Previous track">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5h2v14H6zM20 5v14L9.5 12z" /></svg>
+          </button>
+          <button id="np-play" class="icon-btn play-btn" type="button" aria-label="Play">
+            <svg id="np-icon-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" /></svg>
+            <svg id="np-icon-pause" viewBox="0 0 24 24" aria-hidden="true" hidden><path d="M7 5h4v14H7zM13 5h4v14h-4z" /></svg>
+          </button>
+          <button id="np-next" class="icon-btn" type="button" aria-label="Next track">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 5h2v14h-2zM4 5v14l10.5-7z" /></svg>
+          </button>
+        </div>
+      </div>
+    </section>
 
     <audio id="audio" class="audio-engine" preload="metadata"></audio>
 
