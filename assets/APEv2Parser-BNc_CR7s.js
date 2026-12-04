@@ -1,1 +1,0 @@
-export{P as APEv2Parser,F as APEv2TagParser}from"./core-Ysq63f_S.js";

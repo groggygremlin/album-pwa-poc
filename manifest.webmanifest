@@ -1,7 +1,7 @@
 {
-  "name": "Album Player — Personal Music",
-  "short_name": "Album Player",
-  "description": "A personal offline album player: choose a folder, keep the music on this device, play anywhere.",
+  "name": "Tompify — Personal Music",
+  "short_name": "Tompify",
+  "description": "Tompify is a personal offline album player: choose a folder, keep the music on this device, play anywhere.",
   "id": "./",
   "start_url": "./",
   "scope": "./",
